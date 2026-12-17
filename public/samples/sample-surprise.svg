@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090D24" />
+      <stop offset="100%" stop-color="#311042" />
+    </linearGradient>
+    <radialGradient id="glow3" cx="50%" cy="42%" r="48%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="400" height="400" rx="24" fill="url(#bg3)" />
+  <circle cx="200" cy="175" r="160" fill="url(#glow3)" />
+  <path d="M40 70H70M40 70V100M360 70H330M360 70V100M40 330H70M40 330V300M360 330H330M360 330V300" stroke="#F59E0B" stroke-opacity="0.45" stroke-width="2" />
+  <ellipse cx="200" cy="172" rx="74" ry="92" fill="#F59E0B" fill-opacity="0.1" stroke="#FBBF24" stroke-width="2.5" />
+  <path d="M128 345C134 295 162 275 200 275C238 275 266 295 272 345" stroke="#A855F7" stroke-width="2.5" fill="#A855F7" fill-opacity="0.12" />
+  <path d="M156 138C164 128 176 128 184 138" stroke="#FDE68A" stroke-width="3" stroke-linecap="round" />
+  <path d="M216 138C224 128 236 128 244 138" stroke="#FDE68A" stroke-width="3" stroke-linecap="round" />
+  <circle cx="170" cy="158" r="7" stroke="#FBBF24" stroke-width="2.5" fill="#FBBF24" fill-opacity="0.3" />
+  <circle cx="230" cy="158" r="7" stroke="#FBBF24" stroke-width="2.5" fill="#FBBF24" fill-opacity="0.3" />
+  <path d="M200 168V192" stroke="#94A3B8" stroke-width="2" stroke-linecap="round" />
+  <ellipse cx="200" cy="222" rx="14" ry="16" stroke="#FBBF24" stroke-width="3.5" fill="#FBBF24" fill-opacity="0.2" />
+  <rect x="108" y="64" width="184" height="222" rx="16" stroke="#FBBF24" stroke-opacity="0.55" stroke-dasharray="6 6" stroke-width="1.5" />
+  <text x="200" y="376" text-anchor="middle" fill="#94A3B8" font-family="sans-serif" font-size="13">SAMPLE PORTRAIT 03 • SURPRISED REACTION</text>
+</svg>

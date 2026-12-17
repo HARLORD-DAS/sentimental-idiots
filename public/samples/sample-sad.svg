@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <linearGradient id="bg4" x1="0" y1="0" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050816" />
+      <stop offset="100%" stop-color="#1E293B" />
+    </linearGradient>
+    <radialGradient id="glow4" cx="50%" cy="42%" r="48%">
+      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#60A5FA" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="400" height="400" rx="24" fill="url(#bg4)" />
+  <circle cx="200" cy="175" r="160" fill="url(#glow4)" />
+  <path d="M40 70H70M40 70V100M360 70H330M360 70V100M40 330H70M40 330V300M360 330H330M360 330V300" stroke="#60A5FA" stroke-opacity="0.45" stroke-width="2" />
+  <ellipse cx="200" cy="172" rx="72" ry="90" fill="#60A5FA" fill-opacity="0.1" stroke="#60A5FA" stroke-width="2.5" />
+  <path d="M128 345C134 295 162 275 200 275C238 275 266 295 272 345" stroke="#6366F1" stroke-width="2.5" fill="#6366F1" fill-opacity="0.12" />
+  <path d="M156 150L182 142" stroke="#93C5FD" stroke-width="3" stroke-linecap="round" />
+  <path d="M244 150L218 142" stroke="#93C5FD" stroke-width="3" stroke-linecap="round" />
+  <circle cx="170" cy="162" r="5" fill="#60A5FA" />
+  <circle cx="230" cy="162" r="5" fill="#60A5FA" />
+  <path d="M200 168V192" stroke="#94A3B8" stroke-width="2" stroke-linecap="round" />
+  <path d="M172 226C184 210 216 210 228 226" stroke="#60A5FA" stroke-width="3.5" stroke-linecap="round" />
+  <rect x="108" y="64" width="184" height="222" rx="16" stroke="#60A5FA" stroke-opacity="0.55" stroke-dasharray="6 6" stroke-width="1.5" />
+  <text x="200" y="376" text-anchor="middle" fill="#94A3B8" font-family="sans-serif" font-size="13">SAMPLE PORTRAIT 04 • MELANCHOLY STUDY</text>
+</svg>
